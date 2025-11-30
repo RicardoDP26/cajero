@@ -1,0 +1,82 @@
+body{
+    background-color: rgb(255, 255, 255);
+}
+
+h1{
+    text-align: center;
+    color: rgb(0, 0, 0);
+    padding: 20px;
+    font-size: 60px;
+}
+.cajero{
+    background-color: rgb(0, 0, 0);
+    padding: 20px;
+    border-radius: 20px;
+    width: 932px;
+    margin: auto;
+    border-style: solid;
+    border-color: white;
+} 
+
+input{
+    text-align: center;
+}
+
+input[type="button"]{
+    font-size: 20px;
+    border-radius: 20px;
+    font-size: bold;
+    padding: 25px;
+    cursor: pointer;
+    height:  40px;
+    width: 90px;
+    margin: 3px;
+    box-sizing: content-box;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+
+}
+
+button{
+    font-size: 20px;
+    border-radius: 10px;
+    padding: 25px;
+    cursor: pointer;
+    height:  4px;
+    width: 5px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    padding: 40px;  
+    margin: 3px;
+}
+
+.encabezado{
+    background-color: rgb(0, 0, 0);
+    border-radius: 20px;
+    display: flex;
+    border-style: solid;
+    border-color: rgb(255, 255, 255);
+    width: 925px;
+
+}
+
+#pantalla{
+    background-color: rgb(0, 0, 0);
+    font-size: 100px;
+    border: 3px;
+    border-radius: 20px;
+    width: 610px;
+    height: 275px;
+    border-style: solid;
+    margin: auto;
+    color: white;
+
+    }
+
+
+.factura{
+    display: inline-block;
+    display: flex;
+    margin: 1px;
+    margin-left: 120px;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Cajero Automático</title>
+    <script src="funcionesc.js"></script>
+    <link rel="stylesheet" href="estiloss.css">
+</head>
+<body>
+
+    <h1>Bienvenido al cajero automático</h1>
+    <h2 id="bienvenida"></h2>
+    <h3 id="sueldo"></h3>
+
+    <div class="cajero">
+        <div class="encabezado">
+            <div class="colunm1">
+                <input type="button" value="10,000" onclick="bt10()"><br>
+                <input type="button" value="20,000" onclick="bt20()"><br>
+                <input type="button" value="40,000" onclick="bt40()">
+            </div>
+
+            <div class="colunm2">
+                <input type="number" id="pantalla">
+            </div>
+
+            <div class="colunm3">
+                <input type="button" value="50,000" onclick="bt50()"><br>
+                <input type="button" value="100,000" onclick="bt100()"><br>
+                <input type="button" value="200,000" onclick="bt200()">
+            </div>
+        </div>
+
+        <div class="factura">
+            <div class="botones">
+                <button onclick="bt1()">1</button>
+                <button onclick="bt2()">2</button>
+                <button onclick="bt3()">3</button>
+                <button onclick="btr()">R</button><br>
+                <button onclick="bt4()">4</button>
+                <button onclick="bt5()">5</button>
+                <button onclick="bt6()">6</button>
+                <button onclick="bta()">A</button><br>
+                <button onclick="bt7()">7</button>
+                <button onclick="bt8()">8</button>
+                <button onclick="bt9()">9</button>
+                <button onclick="btc()">C</button><br>
+                <button>.</button>
+                <button onclick="bt0()">0</button>
+                <button>.</button>
+                <button>.</button>
+
+            </div>
+
+            <div class="factura">
+                <input type="text" id="factura" readonly>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
